@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A102A8842EA84C73006DE898 /* TermometroInteligenteBLEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A102A8832EA84C73006DE898 /* TermometroInteligenteBLEApp.swift */; };
+		A102A8862EA84C73006DE898 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A102A8852EA84C73006DE898 /* ContentView.swift */; };
+		A102A8882EA84C7A006DE898 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A102A8872EA84C7A006DE898 /* Assets.xcassets */; };
+		A102A88B2EA84C7A006DE898 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A102A88A2EA84C7A006DE898 /* Preview Assets.xcassets */; };
+		A102A88D2EA84C7A006DE898 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A102A88C2EA84C7A006DE898 /* Persistence.swift */; };
+		A102A8902EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = A102A88E2EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodeld */; };
+		A102A89B2EA84C7B006DE898 /* TermometroInteligenteBLETests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A102A89A2EA84C7B006DE898 /* TermometroInteligenteBLETests.swift */; };
+		A102A8A62EA84C7B006DE898 /* TermometroInteligenteBLEUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A102A8A52EA84C7B006DE898 /* TermometroInteligenteBLEUITests.swift */; };
+		A102A8BF2EA85831006DE898 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A102A8BE2EA85831006DE898 /* CoreDataManager.swift */; };
+		A13C7C582ED6724800711E0C /* VistaConfiguracion.swift in Sources */ = {isa = PBXBuildFile; fileRef = A13C7C572ED6724800711E0C /* VistaConfiguracion.swift */; };
+		A151A1E52ED6184D001CBBB2 /* BLEManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A151A1E42ED6184D001CBBB2 /* BLEManager.swift */; };
+		A151A1F22ED618C0001CBBB2 /* BLEScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A151A1F12ED618C0001CBBB2 /* BLEScanView.swift */; };
+		A151A1FA2ED623D9001CBBB2 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A151A1F92ED623D9001CBBB2 /* HistoryView.swift */; };
+		A151A2162ED63C41001CBBB2 /* TemperatureChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A151A2152ED63C41001CBBB2 /* TemperatureChartView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A102A8972EA84C7B006DE898 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A102A8782EA84C72006DE898 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A102A87F2EA84C73006DE898;
+			remoteInfo = TermometroInteligenteBLE;
+		};
+		A102A8A22EA84C7B006DE898 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A102A8782EA84C72006DE898 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A102A87F2EA84C73006DE898;
+			remoteInfo = TermometroInteligenteBLE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A151A2042ED62ADC001CBBB2 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A102A8802EA84C73006DE898 /* TermometroInteligenteBLE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TermometroInteligenteBLE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A102A8832EA84C73006DE898 /* TermometroInteligenteBLEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermometroInteligenteBLEApp.swift; sourceTree = "<group>"; };
+		A102A8852EA84C73006DE898 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A102A8872EA84C7A006DE898 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A102A88A2EA84C7A006DE898 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A102A88C2EA84C7A006DE898 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		A102A88F2EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = TermometroInteligenteBLE.xcdatamodel; sourceTree = "<group>"; };
+		A102A8912EA84C7A006DE898 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A102A8962EA84C7B006DE898 /* TermometroInteligenteBLETests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TermometroInteligenteBLETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A102A89A2EA84C7B006DE898 /* TermometroInteligenteBLETests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermometroInteligenteBLETests.swift; sourceTree = "<group>"; };
+		A102A89C2EA84C7B006DE898 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A102A8A12EA84C7B006DE898 /* TermometroInteligenteBLEUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TermometroInteligenteBLEUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A102A8A52EA84C7B006DE898 /* TermometroInteligenteBLEUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermometroInteligenteBLEUITests.swift; sourceTree = "<group>"; };
+		A102A8A72EA84C7B006DE898 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A102A8BE2EA85831006DE898 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		A13C7C572ED6724800711E0C /* VistaConfiguracion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VistaConfiguracion.swift; sourceTree = "<group>"; };
+		A151A1E42ED6184D001CBBB2 /* BLEManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEManager.swift; sourceTree = "<group>"; };
+		A151A1F12ED618C0001CBBB2 /* BLEScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEScanView.swift; sourceTree = "<group>"; };
+		A151A1F92ED623D9001CBBB2 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		A151A2152ED63C41001CBBB2 /* TemperatureChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemperatureChartView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A102A87D2EA84C73006DE898 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A102A8932EA84C7B006DE898 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A102A89E2EA84C7B006DE898 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A102A8772EA84C72006DE898 = {
+			isa = PBXGroup;
+			children = (
+				A102A8822EA84C73006DE898 /* TermometroInteligenteBLE */,
+				A102A8992EA84C7B006DE898 /* TermometroInteligenteBLETests */,
+				A102A8A42EA84C7B006DE898 /* TermometroInteligenteBLEUITests */,
+				A102A8812EA84C73006DE898 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A102A8812EA84C73006DE898 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A102A8802EA84C73006DE898 /* TermometroInteligenteBLE.app */,
+				A102A8962EA84C7B006DE898 /* TermometroInteligenteBLETests.xctest */,
+				A102A8A12EA84C7B006DE898 /* TermometroInteligenteBLEUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A102A8822EA84C73006DE898 /* TermometroInteligenteBLE */ = {
+			isa = PBXGroup;
+			children = (
+				A102A8C32EA8598E006DE898 /* Vistas */,
+				A102A8832EA84C73006DE898 /* TermometroInteligenteBLEApp.swift */,
+				A102A8852EA84C73006DE898 /* ContentView.swift */,
+				A102A8872EA84C7A006DE898 /* Assets.xcassets */,
+				A102A88C2EA84C7A006DE898 /* Persistence.swift */,
+				A102A8912EA84C7A006DE898 /* Info.plist */,
+				A102A88E2EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodeld */,
+				A102A8892EA84C7A006DE898 /* Preview Content */,
+				A102A8BE2EA85831006DE898 /* CoreDataManager.swift */,
+			);
+			path = TermometroInteligenteBLE;
+			sourceTree = "<group>";
+		};
+		A102A8892EA84C7A006DE898 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A102A88A2EA84C7A006DE898 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		A102A8992EA84C7B006DE898 /* TermometroInteligenteBLETests */ = {
+			isa = PBXGroup;
+			children = (
+				A102A89A2EA84C7B006DE898 /* TermometroInteligenteBLETests.swift */,
+				A102A89C2EA84C7B006DE898 /* Info.plist */,
+			);
+			path = TermometroInteligenteBLETests;
+			sourceTree = "<group>";
+		};
+		A102A8A42EA84C7B006DE898 /* TermometroInteligenteBLEUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A102A8A52EA84C7B006DE898 /* TermometroInteligenteBLEUITests.swift */,
+				A102A8A72EA84C7B006DE898 /* Info.plist */,
+			);
+			path = TermometroInteligenteBLEUITests;
+			sourceTree = "<group>";
+		};
+		A102A8C32EA8598E006DE898 /* Vistas */ = {
+			isa = PBXGroup;
+			children = (
+				A151A1E42ED6184D001CBBB2 /* BLEManager.swift */,
+				A151A1F12ED618C0001CBBB2 /* BLEScanView.swift */,
+				A151A1F92ED623D9001CBBB2 /* HistoryView.swift */,
+				A151A2152ED63C41001CBBB2 /* TemperatureChartView.swift */,
+				A13C7C572ED6724800711E0C /* VistaConfiguracion.swift */,
+			);
+			path = Vistas;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A102A87F2EA84C73006DE898 /* TermometroInteligenteBLE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A102A8AA2EA84C7B006DE898 /* Build configuration list for PBXNativeTarget "TermometroInteligenteBLE" */;
+			buildPhases = (
+				A102A87C2EA84C73006DE898 /* Sources */,
+				A102A87D2EA84C73006DE898 /* Frameworks */,
+				A102A87E2EA84C73006DE898 /* Resources */,
+				A151A2042ED62ADC001CBBB2 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TermometroInteligenteBLE;
+			packageProductDependencies = (
+			);
+			productName = TermometroInteligenteBLE;
+			productReference = A102A8802EA84C73006DE898 /* TermometroInteligenteBLE.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A102A8952EA84C7B006DE898 /* TermometroInteligenteBLETests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A102A8AD2EA84C7B006DE898 /* Build configuration list for PBXNativeTarget "TermometroInteligenteBLETests" */;
+			buildPhases = (
+				A102A8922EA84C7B006DE898 /* Sources */,
+				A102A8932EA84C7B006DE898 /* Frameworks */,
+				A102A8942EA84C7B006DE898 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A102A8982EA84C7B006DE898 /* PBXTargetDependency */,
+			);
+			name = TermometroInteligenteBLETests;
+			productName = TermometroInteligenteBLETests;
+			productReference = A102A8962EA84C7B006DE898 /* TermometroInteligenteBLETests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A102A8A02EA84C7B006DE898 /* TermometroInteligenteBLEUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A102A8B02EA84C7B006DE898 /* Build configuration list for PBXNativeTarget "TermometroInteligenteBLEUITests" */;
+			buildPhases = (
+				A102A89D2EA84C7B006DE898 /* Sources */,
+				A102A89E2EA84C7B006DE898 /* Frameworks */,
+				A102A89F2EA84C7B006DE898 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A102A8A32EA84C7B006DE898 /* PBXTargetDependency */,
+			);
+			name = TermometroInteligenteBLEUITests;
+			productName = TermometroInteligenteBLEUITests;
+			productReference = A102A8A12EA84C7B006DE898 /* TermometroInteligenteBLEUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A102A8782EA84C72006DE898 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					A102A87F2EA84C73006DE898 = {
+						CreatedOnToolsVersion = 12.4;
+					};
+					A102A8952EA84C7B006DE898 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = A102A87F2EA84C73006DE898;
+					};
+					A102A8A02EA84C7B006DE898 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = A102A87F2EA84C73006DE898;
+					};
+				};
+			};
+			buildConfigurationList = A102A87B2EA84C72006DE898 /* Build configuration list for PBXProject "TermometroInteligenteBLE" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A102A8772EA84C72006DE898;
+			packageReferences = (
+			);
+			productRefGroup = A102A8812EA84C73006DE898 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A102A87F2EA84C73006DE898 /* TermometroInteligenteBLE */,
+				A102A8952EA84C7B006DE898 /* TermometroInteligenteBLETests */,
+				A102A8A02EA84C7B006DE898 /* TermometroInteligenteBLEUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A102A87E2EA84C73006DE898 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A102A88B2EA84C7A006DE898 /* Preview Assets.xcassets in Resources */,
+				A102A8882EA84C7A006DE898 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A102A8942EA84C7B006DE898 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A102A89F2EA84C7B006DE898 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A102A87C2EA84C73006DE898 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A102A88D2EA84C7A006DE898 /* Persistence.swift in Sources */,
+				A151A1FA2ED623D9001CBBB2 /* HistoryView.swift in Sources */,
+				A151A1E52ED6184D001CBBB2 /* BLEManager.swift in Sources */,
+				A151A1F22ED618C0001CBBB2 /* BLEScanView.swift in Sources */,
+				A102A8862EA84C73006DE898 /* ContentView.swift in Sources */,
+				A13C7C582ED6724800711E0C /* VistaConfiguracion.swift in Sources */,
+				A102A8902EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodeld in Sources */,
+				A151A2162ED63C41001CBBB2 /* TemperatureChartView.swift in Sources */,
+				A102A8BF2EA85831006DE898 /* CoreDataManager.swift in Sources */,
+				A102A8842EA84C73006DE898 /* TermometroInteligenteBLEApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A102A8922EA84C7B006DE898 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A102A89B2EA84C7B006DE898 /* TermometroInteligenteBLETests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A102A89D2EA84C7B006DE898 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A102A8A62EA84C7B006DE898 /* TermometroInteligenteBLEUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A102A8982EA84C7B006DE898 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A102A87F2EA84C73006DE898 /* TermometroInteligenteBLE */;
+			targetProxy = A102A8972EA84C7B006DE898 /* PBXContainerItemProxy */;
+		};
+		A102A8A32EA84C7B006DE898 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A102A87F2EA84C73006DE898 /* TermometroInteligenteBLE */;
+			targetProxy = A102A8A22EA84C7B006DE898 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A102A8A82EA84C7B006DE898 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A102A8A92EA84C7B006DE898 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A102A8AB2EA84C7B006DE898 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"TermometroInteligenteBLE/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TermometroInteligenteBLE/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = utec.TermometroInteligenteBLE;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A102A8AC2EA84C7B006DE898 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"TermometroInteligenteBLE/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TermometroInteligenteBLE/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = utec.TermometroInteligenteBLE;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A102A8AE2EA84C7B006DE898 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TermometroInteligenteBLETests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = utec.TermometroInteligenteBLETests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TermometroInteligenteBLE.app/TermometroInteligenteBLE";
+			};
+			name = Debug;
+		};
+		A102A8AF2EA84C7B006DE898 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TermometroInteligenteBLETests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = utec.TermometroInteligenteBLETests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TermometroInteligenteBLE.app/TermometroInteligenteBLE";
+			};
+			name = Release;
+		};
+		A102A8B12EA84C7B006DE898 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TermometroInteligenteBLEUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = utec.TermometroInteligenteBLEUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TermometroInteligenteBLE;
+			};
+			name = Debug;
+		};
+		A102A8B22EA84C7B006DE898 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TermometroInteligenteBLEUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = utec.TermometroInteligenteBLEUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TermometroInteligenteBLE;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A102A87B2EA84C72006DE898 /* Build configuration list for PBXProject "TermometroInteligenteBLE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A102A8A82EA84C7B006DE898 /* Debug */,
+				A102A8A92EA84C7B006DE898 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A102A8AA2EA84C7B006DE898 /* Build configuration list for PBXNativeTarget "TermometroInteligenteBLE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A102A8AB2EA84C7B006DE898 /* Debug */,
+				A102A8AC2EA84C7B006DE898 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A102A8AD2EA84C7B006DE898 /* Build configuration list for PBXNativeTarget "TermometroInteligenteBLETests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A102A8AE2EA84C7B006DE898 /* Debug */,
+				A102A8AF2EA84C7B006DE898 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A102A8B02EA84C7B006DE898 /* Build configuration list for PBXNativeTarget "TermometroInteligenteBLEUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A102A8B12EA84C7B006DE898 /* Debug */,
+				A102A8B22EA84C7B006DE898 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		A102A88E2EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				A102A88F2EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodel */,
+			);
+			currentVersion = A102A88F2EA84C7A006DE898 /* TermometroInteligenteBLE.xcdatamodel */;
+			path = TermometroInteligenteBLE.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = A102A8782EA84C72006DE898 /* Project object */;
+}
